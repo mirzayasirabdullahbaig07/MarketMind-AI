@@ -1,0 +1,241 @@
+name,email,company,source,status,budget,interactions,email_opens,days_since_contact,notes,age
+Ayesha Khan,lead0@example.com,Demo Company 1,Cold outreach,New,8600,4,3,30,Fictional sample,57
+Ayesha Lee,lead1@example.com,Demo Company 2,Email,Qualified,3000,6,0,20,Fictional sample,83
+Ayesha Ahmed,lead2@example.com,Demo Company 3,Social,Won,2900,5,2,31,Fictional sample,151
+Ayesha Silva,lead3@example.com,Demo Company 4,Cold outreach,Qualified,5500,5,4,24,Fictional sample,163
+Ayesha Raza,lead4@example.com,Demo Company 5,Email,Won,7800,4,4,33,Fictional sample,42
+Bilal Khan,lead5@example.com,Demo Company 6,Social,New,3100,3,4,21,Fictional sample,96
+Bilal Lee,lead6@example.com,Demo Company 7,Cold outreach,New,8300,3,0,26,Fictional sample,21
+Bilal Ahmed,lead7@example.com,Demo Company 8,Website,Contacted,5400,5,3,1,Fictional sample,151
+Bilal Silva,lead8@example.com,Demo Company 9,Referral,New,7100,5,2,7,Fictional sample,60
+Bilal Raza,lead9@example.com,Demo Company 10,Website,Contacted,6400,2,3,12,Fictional sample,115
+Sara Khan,lead10@example.com,Demo Company 11,Website,Lost,5000,4,0,25,Fictional sample,162
+Sara Lee,lead11@example.com,Demo Company 12,Cold outreach,Qualified,5500,8,2,43,Fictional sample,101
+Sara Ahmed,lead12@example.com,Demo Company 13,Cold outreach,Contacted,9900,3,3,5,Fictional sample,163
+Sara Silva,lead13@example.com,Demo Company 14,Referral,Contacted,4200,3,4,1,Fictional sample,88
+Sara Raza,lead14@example.com,Demo Company 15,LinkedIn,Lost,9400,3,2,29,Fictional sample,170
+Omar Khan,lead15@example.com,Demo Company 16,Social,Contacted,8000,2,4,33,Fictional sample,122
+Omar Lee,lead16@example.com,Demo Company 17,Referral,Lost,2200,0,2,39,Fictional sample,112
+Omar Ahmed,lead17@example.com,Demo Company 18,Social,Qualified,8700,3,2,21,Fictional sample,88
+Omar Silva,lead18@example.com,Demo Company 19,Referral,Qualified,4100,4,2,34,Fictional sample,175
+Omar Raza,lead19@example.com,Demo Company 20,LinkedIn,Lost,2200,4,2,31,Fictional sample,130
+Hina Khan,lead20@example.com,Demo Company 21,Social,Won,2900,6,5,1,Fictional sample,104
+Hina Lee,lead21@example.com,Demo Company 22,Website,Qualified,1700,1,2,14,Fictional sample,32
+Hina Ahmed,lead22@example.com,Demo Company 23,LinkedIn,Contacted,3700,10,2,32,Fictional sample,150
+Hina Silva,lead23@example.com,Demo Company 24,Website,Lost,1500,1,4,16,Fictional sample,58
+Hina Raza,lead24@example.com,Demo Company 25,Social,Contacted,5600,5,2,26,Fictional sample,16
+Daniel Khan,lead25@example.com,Demo Company 26,Website,Lost,9800,2,1,23,Fictional sample,157
+Daniel Lee,lead26@example.com,Demo Company 27,Cold outreach,New,9600,7,5,29,Fictional sample,123
+Daniel Ahmed,lead27@example.com,Demo Company 28,LinkedIn,Contacted,9400,4,1,40,Fictional sample,71
+Daniel Silva,lead28@example.com,Demo Company 29,LinkedIn,Qualified,2800,3,1,38,Fictional sample,96
+Daniel Raza,lead29@example.com,Demo Company 30,Email,Lost,2600,3,2,14,Fictional sample,151
+Maria Khan,lead30@example.com,Demo Company 31,Email,Contacted,6900,1,1,20,Fictional sample,50
+Maria Lee,lead31@example.com,Demo Company 32,Email,Won,9700,3,6,3,Fictional sample,168
+Maria Ahmed,lead32@example.com,Demo Company 33,Email,Qualified,8300,6,6,36,Fictional sample,20
+Maria Silva,lead33@example.com,Demo Company 34,Cold outreach,Won,2400,7,4,1,Fictional sample,104
+Maria Raza,lead34@example.com,Demo Company 35,Social,Qualified,7400,5,3,20,Fictional sample,129
+Usman Khan,lead35@example.com,Demo Company 36,Social,Lost,5300,4,3,39,Fictional sample,18
+Usman Lee,lead36@example.com,Demo Company 37,Social,Contacted,4700,2,1,41,Fictional sample,51
+Usman Ahmed,lead37@example.com,Demo Company 38,Email,Contacted,5200,2,2,14,Fictional sample,136
+Usman Silva,lead38@example.com,Demo Company 39,LinkedIn,New,5600,5,4,43,Fictional sample,109
+Usman Raza,lead39@example.com,Demo Company 40,Cold outreach,New,9100,4,3,5,Fictional sample,119
+Ayesha Khan,lead40@example.com,Demo Company 41,LinkedIn,New,8000,3,2,32,Fictional sample,120
+Ayesha Lee,lead41@example.com,Demo Company 42,Website,Lost,800,3,4,26,Fictional sample,52
+Ayesha Ahmed,lead42@example.com,Demo Company 43,Cold outreach,Won,7700,5,5,36,Fictional sample,5
+Ayesha Silva,lead43@example.com,Demo Company 44,Referral,New,3400,1,4,38,Fictional sample,155
+Ayesha Raza,lead44@example.com,Demo Company 45,Cold outreach,Qualified,3700,1,5,19,Fictional sample,21
+Bilal Khan,lead45@example.com,Demo Company 46,Email,Contacted,6100,7,1,26,Fictional sample,86
+Bilal Lee,lead46@example.com,Demo Company 47,Referral,Qualified,9800,5,2,33,Fictional sample,157
+Bilal Ahmed,lead47@example.com,Demo Company 48,Referral,Qualified,1100,5,5,6,Fictional sample,10
+Bilal Silva,lead48@example.com,Demo Company 49,LinkedIn,Contacted,5300,5,3,27,Fictional sample,128
+Bilal Raza,lead49@example.com,Demo Company 50,Referral,Lost,2700,4,6,18,Fictional sample,12
+Sara Khan,lead50@example.com,Demo Company 51,Referral,Contacted,9100,3,4,16,Fictional sample,21
+Sara Lee,lead51@example.com,Demo Company 52,Email,Qualified,4900,3,2,11,Fictional sample,41
+Sara Ahmed,lead52@example.com,Demo Company 53,Cold outreach,Qualified,8600,4,4,20,Fictional sample,64
+Sara Silva,lead53@example.com,Demo Company 54,LinkedIn,New,8800,4,3,0,Fictional sample,109
+Sara Raza,lead54@example.com,Demo Company 55,Social,New,1400,3,6,27,Fictional sample,64
+Omar Khan,lead55@example.com,Demo Company 56,Cold outreach,Contacted,7700,5,2,43,Fictional sample,146
+Omar Lee,lead56@example.com,Demo Company 57,Social,Won,8000,2,2,21,Fictional sample,14
+Omar Ahmed,lead57@example.com,Demo Company 58,Email,Won,8300,2,4,20,Fictional sample,17
+Omar Silva,lead58@example.com,Demo Company 59,LinkedIn,Won,9800,3,4,20,Fictional sample,42
+Omar Raza,lead59@example.com,Demo Company 60,Email,New,7700,5,4,6,Fictional sample,4
+Hina Khan,lead60@example.com,Demo Company 61,Website,Lost,8400,5,5,24,Fictional sample,46
+Hina Lee,lead61@example.com,Demo Company 62,LinkedIn,Won,7200,5,2,39,Fictional sample,112
+Hina Ahmed,lead62@example.com,Demo Company 63,LinkedIn,Lost,3300,3,6,39,Fictional sample,121
+Hina Silva,lead63@example.com,Demo Company 64,Website,Qualified,8500,2,4,44,Fictional sample,73
+Hina Raza,lead64@example.com,Demo Company 65,Cold outreach,Lost,7100,2,4,7,Fictional sample,57
+Daniel Khan,lead65@example.com,Demo Company 66,Referral,New,6900,4,1,36,Fictional sample,79
+Daniel Lee,lead66@example.com,Demo Company 67,Referral,New,9700,6,3,22,Fictional sample,100
+Daniel Ahmed,lead67@example.com,Demo Company 68,Website,New,7400,9,3,11,Fictional sample,147
+Daniel Silva,lead68@example.com,Demo Company 69,Cold outreach,Contacted,3700,5,6,34,Fictional sample,27
+Daniel Raza,lead69@example.com,Demo Company 70,Social,New,3300,1,4,8,Fictional sample,165
+Maria Khan,lead70@example.com,Demo Company 71,Cold outreach,New,3600,5,2,20,Fictional sample,69
+Maria Lee,lead71@example.com,Demo Company 72,Website,Qualified,2000,4,2,23,Fictional sample,174
+Maria Ahmed,lead72@example.com,Demo Company 73,Social,New,1200,2,3,24,Fictional sample,55
+Maria Silva,lead73@example.com,Demo Company 74,LinkedIn,Qualified,7600,4,6,26,Fictional sample,140
+Maria Raza,lead74@example.com,Demo Company 75,LinkedIn,New,7900,4,2,4,Fictional sample,83
+Usman Khan,lead75@example.com,Demo Company 76,Referral,Qualified,2000,3,1,39,Fictional sample,0
+Usman Lee,lead76@example.com,Demo Company 77,Email,New,4200,3,7,8,Fictional sample,6
+Usman Ahmed,lead77@example.com,Demo Company 78,Social,Contacted,9200,5,5,43,Fictional sample,27
+Usman Silva,lead78@example.com,Demo Company 79,Email,Lost,8400,5,3,43,Fictional sample,107
+Usman Raza,lead79@example.com,Demo Company 80,Referral,Qualified,6100,2,1,40,Fictional sample,105
+Ayesha Khan,lead80@example.com,Demo Company 81,Email,Won,9700,2,2,13,Fictional sample,29
+Ayesha Lee,lead81@example.com,Demo Company 82,Website,Qualified,3600,2,4,15,Fictional sample,171
+Ayesha Ahmed,lead82@example.com,Demo Company 83,Cold outreach,Qualified,8500,2,2,35,Fictional sample,59
+Ayesha Silva,lead83@example.com,Demo Company 84,Cold outreach,New,9300,4,1,26,Fictional sample,14
+Ayesha Raza,lead84@example.com,Demo Company 85,Website,Qualified,6100,1,6,44,Fictional sample,101
+Bilal Khan,lead85@example.com,Demo Company 86,Email,New,1900,1,1,5,Fictional sample,92
+Bilal Lee,lead86@example.com,Demo Company 87,Cold outreach,Won,3200,2,4,26,Fictional sample,20
+Bilal Ahmed,lead87@example.com,Demo Company 88,Cold outreach,Lost,5300,3,7,23,Fictional sample,71
+Bilal Silva,lead88@example.com,Demo Company 89,Social,Won,3100,4,2,41,Fictional sample,114
+Bilal Raza,lead89@example.com,Demo Company 90,Email,New,1300,2,1,3,Fictional sample,73
+Sara Khan,lead90@example.com,Demo Company 91,Referral,Contacted,2100,4,3,19,Fictional sample,65
+Sara Lee,lead91@example.com,Demo Company 92,Social,Contacted,9600,2,0,5,Fictional sample,48
+Sara Ahmed,lead92@example.com,Demo Company 93,LinkedIn,New,4100,5,3,34,Fictional sample,71
+Sara Silva,lead93@example.com,Demo Company 94,Referral,Qualified,5900,6,3,5,Fictional sample,48
+Sara Raza,lead94@example.com,Demo Company 95,Website,Won,4600,0,4,43,Fictional sample,34
+Omar Khan,lead95@example.com,Demo Company 96,Email,Contacted,8100,6,3,13,Fictional sample,42
+Omar Lee,lead96@example.com,Demo Company 97,Social,Lost,1400,3,2,19,Fictional sample,21
+Omar Ahmed,lead97@example.com,Demo Company 98,Email,Won,3100,3,2,13,Fictional sample,18
+Omar Silva,lead98@example.com,Demo Company 99,Email,New,6000,5,3,15,Fictional sample,51
+Omar Raza,lead99@example.com,Demo Company 100,Cold outreach,Won,8100,5,2,31,Fictional sample,99
+Hina Khan,lead100@example.com,Demo Company 101,Social,Lost,4800,2,3,16,Fictional sample,14
+Hina Lee,lead101@example.com,Demo Company 102,LinkedIn,New,7100,5,4,3,Fictional sample,80
+Hina Ahmed,lead102@example.com,Demo Company 103,Email,Qualified,8100,2,2,6,Fictional sample,119
+Hina Silva,lead103@example.com,Demo Company 104,Email,Qualified,6600,1,3,5,Fictional sample,128
+Hina Raza,lead104@example.com,Demo Company 105,Referral,Qualified,8200,5,2,44,Fictional sample,84
+Daniel Khan,lead105@example.com,Demo Company 106,Referral,New,9500,7,2,29,Fictional sample,115
+Daniel Lee,lead106@example.com,Demo Company 107,Email,Qualified,2500,4,6,42,Fictional sample,100
+Daniel Ahmed,lead107@example.com,Demo Company 108,LinkedIn,Qualified,4600,4,3,30,Fictional sample,171
+Daniel Silva,lead108@example.com,Demo Company 109,Email,Won,2600,2,0,31,Fictional sample,152
+Daniel Raza,lead109@example.com,Demo Company 110,Website,Won,4400,7,2,31,Fictional sample,61
+Maria Khan,lead110@example.com,Demo Company 111,Website,Contacted,500,6,3,39,Fictional sample,9
+Maria Lee,lead111@example.com,Demo Company 112,Referral,Won,7000,1,5,32,Fictional sample,158
+Maria Ahmed,lead112@example.com,Demo Company 113,LinkedIn,Lost,2700,3,1,20,Fictional sample,0
+Maria Silva,lead113@example.com,Demo Company 114,Social,Lost,8400,2,7,29,Fictional sample,69
+Maria Raza,lead114@example.com,Demo Company 115,LinkedIn,New,7300,4,3,17,Fictional sample,43
+Usman Khan,lead115@example.com,Demo Company 116,LinkedIn,New,3600,4,0,24,Fictional sample,118
+Usman Lee,lead116@example.com,Demo Company 117,Email,Qualified,4800,7,1,6,Fictional sample,3
+Usman Ahmed,lead117@example.com,Demo Company 118,Cold outreach,New,6800,2,4,33,Fictional sample,144
+Usman Silva,lead118@example.com,Demo Company 119,LinkedIn,Qualified,4400,2,4,1,Fictional sample,111
+Usman Raza,lead119@example.com,Demo Company 120,Email,Lost,2400,2,2,3,Fictional sample,71
+Ayesha Khan,lead120@example.com,Demo Company 121,LinkedIn,Contacted,900,3,3,11,Fictional sample,0
+Ayesha Lee,lead121@example.com,Demo Company 122,Email,Contacted,5700,5,3,9,Fictional sample,80
+Ayesha Ahmed,lead122@example.com,Demo Company 123,LinkedIn,Contacted,5500,4,6,34,Fictional sample,99
+Ayesha Silva,lead123@example.com,Demo Company 124,Email,Qualified,7800,7,6,33,Fictional sample,113
+Ayesha Raza,lead124@example.com,Demo Company 125,Email,New,1700,6,3,10,Fictional sample,69
+Bilal Khan,lead125@example.com,Demo Company 126,Social,Contacted,1100,5,4,8,Fictional sample,19
+Bilal Lee,lead126@example.com,Demo Company 127,Cold outreach,New,7400,4,4,15,Fictional sample,32
+Bilal Ahmed,lead127@example.com,Demo Company 128,Referral,Qualified,7400,2,2,23,Fictional sample,95
+Bilal Silva,lead128@example.com,Demo Company 129,Email,Won,8000,3,6,32,Fictional sample,42
+Bilal Raza,lead129@example.com,Demo Company 130,LinkedIn,Contacted,600,5,6,11,Fictional sample,17
+Sara Khan,lead130@example.com,Demo Company 131,LinkedIn,Contacted,6700,5,4,31,Fictional sample,68
+Sara Lee,lead131@example.com,Demo Company 132,Website,Qualified,9600,3,1,19,Fictional sample,40
+Sara Ahmed,lead132@example.com,Demo Company 133,Referral,New,7700,3,2,3,Fictional sample,71
+Sara Silva,lead133@example.com,Demo Company 134,LinkedIn,New,4900,5,1,37,Fictional sample,112
+Sara Raza,lead134@example.com,Demo Company 135,Social,Contacted,5000,5,1,14,Fictional sample,29
+Omar Khan,lead135@example.com,Demo Company 136,Referral,Contacted,4300,5,2,29,Fictional sample,174
+Omar Lee,lead136@example.com,Demo Company 137,LinkedIn,New,1000,2,4,12,Fictional sample,23
+Omar Ahmed,lead137@example.com,Demo Company 138,Cold outreach,Won,7300,3,3,20,Fictional sample,179
+Omar Silva,lead138@example.com,Demo Company 139,Cold outreach,Qualified,5600,4,3,29,Fictional sample,65
+Omar Raza,lead139@example.com,Demo Company 140,Website,Contacted,5400,3,5,12,Fictional sample,46
+Hina Khan,lead140@example.com,Demo Company 141,Referral,New,9300,3,2,3,Fictional sample,127
+Hina Lee,lead141@example.com,Demo Company 142,Social,Won,7400,6,1,36,Fictional sample,26
+Hina Ahmed,lead142@example.com,Demo Company 143,Referral,New,9600,8,2,3,Fictional sample,112
+Hina Silva,lead143@example.com,Demo Company 144,Website,New,1300,5,4,29,Fictional sample,93
+Hina Raza,lead144@example.com,Demo Company 145,LinkedIn,New,9500,4,8,26,Fictional sample,149
+Daniel Khan,lead145@example.com,Demo Company 146,Cold outreach,New,5800,3,5,19,Fictional sample,79
+Daniel Lee,lead146@example.com,Demo Company 147,Referral,Lost,4300,6,2,7,Fictional sample,42
+Daniel Ahmed,lead147@example.com,Demo Company 148,Email,Contacted,5800,4,2,39,Fictional sample,68
+Daniel Silva,lead148@example.com,Demo Company 149,Email,Contacted,800,4,2,17,Fictional sample,20
+Daniel Raza,lead149@example.com,Demo Company 150,Referral,Won,9300,2,5,31,Fictional sample,138
+Maria Khan,lead150@example.com,Demo Company 151,Cold outreach,Qualified,6400,2,4,37,Fictional sample,25
+Maria Lee,lead151@example.com,Demo Company 152,Cold outreach,New,800,4,2,44,Fictional sample,127
+Maria Ahmed,lead152@example.com,Demo Company 153,LinkedIn,Contacted,9100,3,1,35,Fictional sample,68
+Maria Silva,lead153@example.com,Demo Company 154,Cold outreach,Lost,4800,7,1,29,Fictional sample,101
+Maria Raza,lead154@example.com,Demo Company 155,Email,Contacted,1600,5,3,43,Fictional sample,72
+Usman Khan,lead155@example.com,Demo Company 156,Cold outreach,Won,6400,6,1,40,Fictional sample,111
+Usman Lee,lead156@example.com,Demo Company 157,Cold outreach,New,1100,2,5,1,Fictional sample,136
+Usman Ahmed,lead157@example.com,Demo Company 158,Email,Won,5700,4,5,24,Fictional sample,104
+Usman Silva,lead158@example.com,Demo Company 159,Website,Won,7700,2,4,14,Fictional sample,96
+Usman Raza,lead159@example.com,Demo Company 160,Referral,Won,1200,4,1,31,Fictional sample,121
+Ayesha Khan,lead160@example.com,Demo Company 161,Email,Qualified,8000,3,3,5,Fictional sample,82
+Ayesha Lee,lead161@example.com,Demo Company 162,Website,Contacted,6100,2,5,37,Fictional sample,167
+Ayesha Ahmed,lead162@example.com,Demo Company 163,Social,New,3500,6,1,43,Fictional sample,17
+Ayesha Silva,lead163@example.com,Demo Company 164,Cold outreach,Qualified,2600,2,2,4,Fictional sample,170
+Ayesha Raza,lead164@example.com,Demo Company 165,Website,Won,600,6,3,33,Fictional sample,43
+Bilal Khan,lead165@example.com,Demo Company 166,Email,New,2300,5,7,21,Fictional sample,176
+Bilal Lee,lead166@example.com,Demo Company 167,Referral,Contacted,3200,2,2,44,Fictional sample,107
+Bilal Ahmed,lead167@example.com,Demo Company 168,Website,Qualified,8800,6,1,27,Fictional sample,154
+Bilal Silva,lead168@example.com,Demo Company 169,LinkedIn,Won,5300,5,0,42,Fictional sample,6
+Bilal Raza,lead169@example.com,Demo Company 170,Cold outreach,Lost,2300,7,7,2,Fictional sample,18
+Sara Khan,lead170@example.com,Demo Company 171,Cold outreach,New,7500,3,2,27,Fictional sample,22
+Sara Lee,lead171@example.com,Demo Company 172,Email,New,4800,5,2,35,Fictional sample,81
+Sara Ahmed,lead172@example.com,Demo Company 173,Email,Won,8400,5,2,2,Fictional sample,4
+Sara Silva,lead173@example.com,Demo Company 174,Email,Qualified,7600,3,2,32,Fictional sample,140
+Sara Raza,lead174@example.com,Demo Company 175,Referral,Won,9300,4,4,37,Fictional sample,160
+Omar Khan,lead175@example.com,Demo Company 176,LinkedIn,Lost,7200,4,3,42,Fictional sample,52
+Omar Lee,lead176@example.com,Demo Company 177,Cold outreach,Lost,1500,7,4,24,Fictional sample,49
+Omar Ahmed,lead177@example.com,Demo Company 178,LinkedIn,Won,5700,3,0,16,Fictional sample,109
+Omar Silva,lead178@example.com,Demo Company 179,Website,Won,4500,3,5,38,Fictional sample,156
+Omar Raza,lead179@example.com,Demo Company 180,Website,Contacted,8100,4,7,21,Fictional sample,9
+Hina Khan,lead180@example.com,Demo Company 181,Social,Qualified,1900,2,4,14,Fictional sample,92
+Hina Lee,lead181@example.com,Demo Company 182,Referral,New,4900,3,0,41,Fictional sample,36
+Hina Ahmed,lead182@example.com,Demo Company 183,Cold outreach,Won,8300,5,4,35,Fictional sample,89
+Hina Silva,lead183@example.com,Demo Company 184,Cold outreach,Won,6300,5,4,18,Fictional sample,72
+Hina Raza,lead184@example.com,Demo Company 185,Email,Won,800,8,7,1,Fictional sample,71
+Daniel Khan,lead185@example.com,Demo Company 186,LinkedIn,Contacted,8200,5,2,37,Fictional sample,12
+Daniel Lee,lead186@example.com,Demo Company 187,Social,Contacted,3900,6,5,9,Fictional sample,161
+Daniel Ahmed,lead187@example.com,Demo Company 188,Email,Contacted,6900,3,2,18,Fictional sample,76
+Daniel Silva,lead188@example.com,Demo Company 189,LinkedIn,New,6700,2,2,2,Fictional sample,162
+Daniel Raza,lead189@example.com,Demo Company 190,Website,Won,6500,10,2,15,Fictional sample,41
+Maria Khan,lead190@example.com,Demo Company 191,LinkedIn,Qualified,4400,4,2,40,Fictional sample,152
+Maria Lee,lead191@example.com,Demo Company 192,Social,Contacted,4300,3,5,12,Fictional sample,155
+Maria Ahmed,lead192@example.com,Demo Company 193,Referral,Qualified,1400,6,3,3,Fictional sample,139
+Maria Silva,lead193@example.com,Demo Company 194,Referral,Won,5800,5,4,9,Fictional sample,57
+Maria Raza,lead194@example.com,Demo Company 195,Social,Contacted,3200,4,8,7,Fictional sample,121
+Usman Khan,lead195@example.com,Demo Company 196,LinkedIn,Won,4200,4,4,19,Fictional sample,68
+Usman Lee,lead196@example.com,Demo Company 197,Social,Lost,2000,6,2,6,Fictional sample,174
+Usman Ahmed,lead197@example.com,Demo Company 198,Referral,Contacted,7500,1,3,7,Fictional sample,144
+Usman Silva,lead198@example.com,Demo Company 199,Cold outreach,New,9200,6,3,11,Fictional sample,74
+Usman Raza,lead199@example.com,Demo Company 200,Referral,Won,4100,2,5,37,Fictional sample,100
+Ayesha Khan,lead200@example.com,Demo Company 201,LinkedIn,Lost,4500,3,3,12,Fictional sample,165
+Ayesha Lee,lead201@example.com,Demo Company 202,Cold outreach,New,4900,2,5,43,Fictional sample,9
+Ayesha Ahmed,lead202@example.com,Demo Company 203,Referral,Won,1100,5,2,33,Fictional sample,37
+Ayesha Silva,lead203@example.com,Demo Company 204,Email,Won,7600,4,0,4,Fictional sample,39
+Ayesha Raza,lead204@example.com,Demo Company 205,Social,Lost,8800,2,4,16,Fictional sample,4
+Bilal Khan,lead205@example.com,Demo Company 206,LinkedIn,New,5200,6,3,2,Fictional sample,109
+Bilal Lee,lead206@example.com,Demo Company 207,Referral,New,1000,4,3,8,Fictional sample,123
+Bilal Ahmed,lead207@example.com,Demo Company 208,Email,Lost,3700,5,7,0,Fictional sample,35
+Bilal Silva,lead208@example.com,Demo Company 209,LinkedIn,New,1900,2,3,16,Fictional sample,134
+Bilal Raza,lead209@example.com,Demo Company 210,Cold outreach,New,8300,3,6,41,Fictional sample,44
+Sara Khan,lead210@example.com,Demo Company 211,Social,Qualified,8100,5,3,43,Fictional sample,158
+Sara Lee,lead211@example.com,Demo Company 212,LinkedIn,Contacted,4100,4,2,3,Fictional sample,112
+Sara Ahmed,lead212@example.com,Demo Company 213,Referral,Won,4000,4,4,14,Fictional sample,85
+Sara Silva,lead213@example.com,Demo Company 214,Email,New,8500,3,4,30,Fictional sample,89
+Sara Raza,lead214@example.com,Demo Company 215,Website,Lost,1300,4,2,33,Fictional sample,32
+Omar Khan,lead215@example.com,Demo Company 216,Social,New,7900,4,1,13,Fictional sample,48
+Omar Lee,lead216@example.com,Demo Company 217,Cold outreach,Won,9600,1,7,21,Fictional sample,58
+Omar Ahmed,lead217@example.com,Demo Company 218,LinkedIn,New,4700,2,3,8,Fictional sample,100
+Omar Silva,lead218@example.com,Demo Company 219,Cold outreach,Contacted,7600,3,3,23,Fictional sample,85
+Omar Raza,lead219@example.com,Demo Company 220,Email,New,7200,4,4,11,Fictional sample,114
+Hina Khan,lead220@example.com,Demo Company 221,Email,Contacted,9000,5,5,7,Fictional sample,142
+Hina Lee,lead221@example.com,Demo Company 222,Social,Contacted,800,9,3,31,Fictional sample,7
+Hina Ahmed,lead222@example.com,Demo Company 223,Social,Won,7200,4,8,6,Fictional sample,149
+Hina Silva,lead223@example.com,Demo Company 224,Cold outreach,Contacted,4200,7,2,0,Fictional sample,49
+Hina Raza,lead224@example.com,Demo Company 225,Cold outreach,New,8600,2,3,21,Fictional sample,20
+Daniel Khan,lead225@example.com,Demo Company 226,Referral,Lost,8600,2,1,38,Fictional sample,55
+Daniel Lee,lead226@example.com,Demo Company 227,LinkedIn,Lost,3200,3,0,16,Fictional sample,138
+Daniel Ahmed,lead227@example.com,Demo Company 228,Cold outreach,Lost,6000,5,5,25,Fictional sample,158
+Daniel Silva,lead228@example.com,Demo Company 229,Website,New,5100,4,2,8,Fictional sample,136
+Daniel Raza,lead229@example.com,Demo Company 230,Referral,Contacted,5700,2,4,10,Fictional sample,9
+Maria Khan,lead230@example.com,Demo Company 231,Email,New,8400,4,2,7,Fictional sample,18
+Maria Lee,lead231@example.com,Demo Company 232,Social,New,6800,4,4,9,Fictional sample,62
+Maria Ahmed,lead232@example.com,Demo Company 233,Social,New,7600,8,2,27,Fictional sample,1
+Maria Silva,lead233@example.com,Demo Company 234,Social,Qualified,6900,3,2,29,Fictional sample,35
+Maria Raza,lead234@example.com,Demo Company 235,Email,New,2800,1,0,14,Fictional sample,46
+Usman Khan,lead235@example.com,Demo Company 236,Referral,New,6000,6,3,28,Fictional sample,125
+Usman Lee,lead236@example.com,Demo Company 237,Cold outreach,Lost,4100,3,2,17,Fictional sample,109
+Usman Ahmed,lead237@example.com,Demo Company 238,LinkedIn,Contacted,4400,5,4,14,Fictional sample,146
+Usman Silva,lead238@example.com,Demo Company 239,Cold outreach,New,1500,5,1,7,Fictional sample,4
+Usman Raza,lead239@example.com,Demo Company 240,Social,Qualified,2200,4,2,15,Fictional sample,10
